@@ -1,0 +1,29 @@
+{
+  "name": "ai-prompt-injection-guard-kit-lite",
+  "version": "0.1.0",
+  "description": "Free TypeScript Lite starter for detecting obvious prompt-injection patterns.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "dev": "tsx examples/basic-demo.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": ["ai", "llm", "prompt-injection", "typescript", "guardrails"],
+  "author": "ArchiNode",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.1"
+  }
+}
